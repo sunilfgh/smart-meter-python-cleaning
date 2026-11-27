@@ -1,0 +1,6 @@
+log_id,meter_id,reading_date,hour_of_day,kwh_consumed,voltage_v,comm_status,kwh_flag_negative,valid_hour
+101,MTR-101,2026-11-01,10,12.5,232.0,OK,False,True
+102,MTR-101,2026-11-01,11,0.0,230.5,Non-Comm,False,True
+103,MTR-102,2026-01-11,12,0.0,228.0,OK,True,True
+104,MTR-103,2026-11-01,25,18.0,235.0,OK,False,False
+105,MTR-104,2026-11-02,14,65.0,231.2,OK,False,True

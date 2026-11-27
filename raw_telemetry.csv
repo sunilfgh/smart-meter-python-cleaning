@@ -1,0 +1,7 @@
+log_id,meter_id,reading_date,hour_of_day,kwh_consumed,voltage_v,comm_status
+101,mtr-101 ,2026-11-01,10,12.50,232.0,OK
+102,MTR-101,2026/11/01,11,,230.5,Non-Comm
+102,MTR-101,2026/11/01,11,,230.5,Non-Comm
+103,MTR-102,01-11-2026,12,-4.20,228.0,OK
+104,MTR-103,2026-11-01,25,18.00,235.0, ok 
+105,MTR-104,2026-11-02,14,65.00,,OK
